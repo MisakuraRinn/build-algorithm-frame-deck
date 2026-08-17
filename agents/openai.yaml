@@ -1,0 +1,4 @@
+interface:
+  display_name: "算法逐帧演示课件"
+  short_description: "把算法知识点或题目转化为可验证的逐帧演示 PPTX"
+  default_prompt: "Use $build-algorithm-frame-deck to turn this algorithm topic or problem into an editable frame-by-frame teaching deck."
